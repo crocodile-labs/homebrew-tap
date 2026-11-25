@@ -1,25 +1,25 @@
 class Openmoat < Formula
   desc "Policy checks for AI coding agents: decides allow, defer, review or deny for each tool call the hook of Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot CLI and seven more agents reports, configures Claude Code's, Codex's and Cursor's own OS sandboxes from the same policy, and keeps a local audit log."
   homepage "https://github.com/crocodile-labs/openmoat"
-  version "0.27.0"
+  version "0.28.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/crocodile-labs/openmoat/releases/download/v0.27.0/openmoat-aarch64-apple-darwin.tar.xz"
-      sha256 "3aa1d5b63948ebc22b96d69e9b5f263906d0012a9110ce5566a5bf709d865d55"
+      url "https://github.com/crocodile-labs/openmoat/releases/download/v0.28.0/openmoat-aarch64-apple-darwin.tar.xz"
+      sha256 "d24a38af8743c73ff2ce622e531d1c3b70f07f7c931004e45dd961e54b965690"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/crocodile-labs/openmoat/releases/download/v0.27.0/openmoat-x86_64-apple-darwin.tar.xz"
-      sha256 "eee395ef1190cc16b5d003112cc90a9e5527a3e45f0840bfdba3edab6df4b22a"
+      url "https://github.com/crocodile-labs/openmoat/releases/download/v0.28.0/openmoat-x86_64-apple-darwin.tar.xz"
+      sha256 "6bd3d9543c5dcbd989e0637fbbc3189eb1f846c348160907c521365aa1fb39cd"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/crocodile-labs/openmoat/releases/download/v0.27.0/openmoat-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "12d03053c6c649d4d21ce842ba24a5ba77bdd94008c880285364ab42174d2a14"
+      url "https://github.com/crocodile-labs/openmoat/releases/download/v0.28.0/openmoat-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "49d3763ef3da9fcd736a9aa240b2fe6db3725551f197161d92444a5a67180143"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/crocodile-labs/openmoat/releases/download/v0.27.0/openmoat-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "46813e131e8b17812075405b45d714a2897f172c36e439ba407e21c659a6bf58"
+      url "https://github.com/crocodile-labs/openmoat/releases/download/v0.28.0/openmoat-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "e9a8ad598e3cb11a8cfda178c422b589398c4e47436b0ad832edc871235e29ce"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
